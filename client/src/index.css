@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --color-primary: #5B4B8A;
+  --color-primary-hover: #4A3C73;
+  --color-primary-light: #7361A6;
+  --color-secondary: #9C8FC7;
+  --color-secondary-hover: #8979B6;
+  --color-tint: #E9E4F5;
+  --color-tint-hover: #DDD6EE;
+  --color-background: #FAF8FE;
+  --color-surface: #FFFFFF;
+  --color-card-border: #E9E4F5;
+  --color-accent: #A7D3A6;
+  --color-accent-hover: #95C794;
+  --color-accent-text: #24203A;
+  --color-text: #24203A;
+  --color-text-muted: #6B657F;
+  
+  --color-status-instock: #2E9E6B;
+  --color-status-lowstock: #F5A623;
+  --color-status-outofstock: #C9402F;
+  --color-status-info: #1565C0;
+}
+
+.dark {
+  --color-primary: #8675BA;
+  --color-primary-hover: #9C8FC7;
+  --color-primary-light: #4D3F75;
+  --color-secondary: #B1A5DB;
+  --color-secondary-hover: #C5BCF0;
+  --color-tint: #251F3A;
+  --color-tint-hover: #322A4F;
+  --color-background: #14111E;
+  --color-surface: #1E1A2D;
+  --color-card-border: #322B4A;
+  --color-accent: #A7D3A6;
+  --color-accent-hover: #BEE3BD;
+  --color-accent-text: #14111E;
+  --color-text: #F3F0FA;
+  --color-text-muted: #A8A1C0;
+
+  --color-status-instock: #34D399;
+  --color-status-lowstock: #FBBF24;
+  --color-status-outofstock: #F87171;
+  --color-status-info: #60A5FA;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Dark mode theme token mapping for system consistency */
+.dark .bg-white {
+  background-color: var(--color-surface);
+}
+.dark [class*="bg-[#FAF8FE]"] {
+  background-color: var(--color-background);
+}
+.dark [class*="bg-[#E9E4F5]"] {
+  background-color: var(--color-tint);
+}
+.dark [class*="border-[#E9E4F5]"] {
+  border-color: var(--color-card-border);
+}
+.dark [class*="text-[#24203A]"] {
+  color: var(--color-text);
+}
+.dark [class*="text-[#6B657F]"] {
+  color: var(--color-text-muted);
+}
+.dark [class*="divide-[#E9E4F5]"] > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--color-card-border);
+}
+.dark input, .dark select, .dark textarea {
+  color-scheme: dark;
+}
+.dark select option {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+/* Custom scrollbars with dark mode awareness */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-secondary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Reusable buttons & badge helpers */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.btn-accent {
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 8px rgba(167, 211, 166, 0.35);
+}
+.btn-accent:hover {
+  background-color: var(--color-accent-hover);
+}
+
+.btn-secondary {
+  background-color: var(--color-tint);
+  color: var(--color-text);
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  border: 1px solid var(--color-card-border);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-secondary:hover {
+  background-color: var(--color-tint-hover);
+}
+
+/* Leaflet container */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.75rem;
+  z-index: 10;
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.7) invert(1) contrast(3) hue-rotate(200deg) saturate(0.3) brightness(0.7);
+}

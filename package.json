@@ -1,0 +1,16 @@
+{
+  "name": "ruralmed-connect",
+  "version": "1.0.0",
+  "description": "RuralMed Connect - Smart Rural Medicine Distribution Ecosystem",
+  "private": true,
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "ml": "cd ml-service && uvicorn main:app --reload --port 8000"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

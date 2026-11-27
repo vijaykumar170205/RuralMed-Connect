@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8FE"/>
+      <stop offset="100%" stop-color="#ECE7F6"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#5B4B8A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <!-- Medicine Carton Box -->
+  <g filter="url(#sh)">
+    <rect x="45" y="45" width="310" height="195" rx="16" fill="url(#box)" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Header Brand Stripe -->
+    <path d="M45 61 Q45 45 61 45 L339 45 Q355 45 355 61 L355 115 L45 115 Z" fill="#7C3AED"/>
+    <text x="70" y="82" font-family="Inter, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF">TRAMAZAC 50</text>
+    <text x="70" y="103" font-family="Inter, sans-serif" font-weight="600" font-size="11" fill="rgba(255,255,255,0.88)">CAPSULE • 50 mg</text>
+
+    <!-- Active Salt -->
+    <text x="70" y="145" font-family="Inter, sans-serif" font-weight="700" font-size="13" fill="#1E293B">Tramadol Hydrochloride</text>
+    <text x="70" y="162" font-family="Inter, sans-serif" font-weight="500" font-size="10" fill="#64748B">10 x 10 Capsules • NLEM Certified Formulation</text>
+
+    <!-- Blister Pack Pill Icons -->
+    <g transform="translate(70, 182)">
+      <rect x="0" y="0" width="36" height="20" rx="10" fill="#E2E8F0" stroke="#7C3AED" stroke-width="1.5"/>
+      <rect x="46" y="0" width="36" height="20" rx="10" fill="#E2E8F0" stroke="#7C3AED" stroke-width="1.5"/>
+      <rect x="92" y="0" width="36" height="20" rx="10" fill="#E2E8F0" stroke="#7C3AED" stroke-width="1.5"/>
+      <rect x="138" y="0" width="36" height="20" rx="10" fill="#E2E8F0" stroke="#7C3AED" stroke-width="1.5"/>
+      <rect x="184" y="0" width="36" height="20" rx="10" fill="#E2E8F0" stroke="#7C3AED" stroke-width="1.5"/>
+    </g>
+
+    <!-- Authentic Barcode Indicator -->
+    <g transform="translate(270, 175)" opacity="0.6">
+      <rect x="0" y="0" width="2" height="25" fill="#1E293B"/>
+      <rect x="5" y="0" width="4" height="25" fill="#1E293B"/>
+      <rect x="12" y="0" width="1" height="25" fill="#1E293B"/>
+      <rect x="16" y="0" width="3" height="25" fill="#1E293B"/>
+      <rect x="23" y="0" width="2" height="25" fill="#1E293B"/>
+      <rect x="28" y="0" width="4" height="25" fill="#1E293B"/>
+      <rect x="36" y="0" width="2" height="25" fill="#1E293B"/>
+      <rect x="42" y="0" width="3" height="25" fill="#1E293B"/>
+      <rect x="48" y="0" width="1" height="25" fill="#1E293B"/>
+      <rect x="53" y="0" width="4" height="25" fill="#1E293B"/>
+      <rect x="60" y="0" width="2" height="25" fill="#1E293B"/>
+    </g>
+  </g>
+
+  <!-- Top Badges -->
+  <rect x="25" y="16" width="115" height="22" rx="11" fill="#7C3AED" opacity="0.12"/>
+  <text x="82" y="31" font-family="Inter, sans-serif" font-weight="700" font-size="10" fill="#7C3AED" text-anchor="middle">Analgesic / Antipyretic</text>
+  <g transform="translate(340, 24)"><rect width="32" height="22" rx="4" fill="#EF4444"/><text x="16" y="16" font-family="Inter, sans-serif" font-weight="900" font-size="13" fill="#FFFFFF" text-anchor="middle">Rx</text></g>
+  <text x="200" y="270" font-family="Inter, sans-serif" font-weight="800" font-size="14" fill="#1E293B" text-anchor="middle">TRAMAZAC 50</text>
+  <text x="200" y="286" font-family="Inter, sans-serif" font-weight="500" font-size="10" fill="#64748B" text-anchor="middle">Tramadol Hydrochloride • 50 mg</text>
+</svg>

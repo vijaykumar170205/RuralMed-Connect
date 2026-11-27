@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8FE"/>
+      <stop offset="100%" stop-color="#ECE7F6"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A3412"/>
+      <stop offset="40%" stop-color="#C2410C"/>
+      <stop offset="80%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5B4B8A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <!-- Bottle Graphic -->
+  <g filter="url(#sh)">
+    <!-- Cap -->
+    <rect x="170" y="35" width="60" height="35" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <line x1="180" y1="35" x2="180" y2="70" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="190" y1="35" x2="190" y2="70" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="200" y1="35" x2="200" y2="70" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="210" y1="35" x2="210" y2="70" stroke="#E2E8F0" stroke-width="2"/>
+    <line x1="220" y1="35" x2="220" y2="70" stroke="#E2E8F0" stroke-width="2"/>
+
+    <!-- Neck -->
+    <rect x="180" y="70" width="40" height="18" fill="url(#bottle)"/>
+
+    <!-- Main Bottle Body -->
+    <rect x="135" y="88" width="130" height="150" rx="18" fill="url(#bottle)"/>
+
+    <!-- Paper Label -->
+    <rect x="145" y="105" width="110" height="115" rx="8" fill="#FFFFFF"/>
+    <rect x="145" y="105" width="110" height="18" rx="4" fill="#0284C7"/>
+    <text x="200" y="118" font-family="Inter, sans-serif" font-weight="700" font-size="8" fill="#FFFFFF" text-anchor="middle">EMERGENCY & CRITICAL CARE</text>
+    <text x="200" y="145" font-family="Inter, sans-serif" font-weight="900" font-size="12" fill="#1E293B" text-anchor="middle">CIPLOX EYE DRO</text>
+    <text x="200" y="160" font-family="Inter, sans-serif" font-weight="600" font-size="8" fill="#0284C7" text-anchor="middle">10 ml bottle</text>
+    <line x1="155" y1="172" x2="245" y2="172" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="200" y="185" font-family="Inter, sans-serif" font-weight="500" font-size="7" fill="#64748B" text-anchor="middle">Ciprofloxacin</text>
+    <rect x="160" y="196" width="80" height="14" rx="7" fill="#0284C7" opacity="0.15"/>
+    <text x="200" y="206" font-family="Inter, sans-serif" font-weight="700" font-size="7" fill="#0284C7" text-anchor="middle">EYE DROPS</text>
+  </g>
+
+  <!-- Card Info Footer -->
+  <rect x="25" y="20" width="110" height="24" rx="12" fill="#0284C7" opacity="0.12"/>
+  <text x="80" y="36" font-family="Inter, sans-serif" font-weight="700" font-size="11" fill="#0284C7" text-anchor="middle">Emergency & Critical Care</text>
+  <g transform="translate(340, 24)"><rect width="32" height="22" rx="4" fill="#EF4444"/><text x="16" y="16" font-family="Inter, sans-serif" font-weight="900" font-size="13" fill="#FFFFFF" text-anchor="middle">Rx</text></g>
+  <text x="200" y="270" font-family="Inter, sans-serif" font-weight="800" font-size="14" fill="#1E293B" text-anchor="middle">CIPLOX EYE DROPS</text>
+  <text x="200" y="286" font-family="Inter, sans-serif" font-weight="500" font-size="10" fill="#64748B" text-anchor="middle">Ciprofloxacin • 10 ml bottle</text>
+</svg>

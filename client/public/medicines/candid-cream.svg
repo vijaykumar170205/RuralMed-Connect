@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8FE"/>
+      <stop offset="100%" stop-color="#ECE7F6"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5B4B8A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+
+  <g filter="url(#sh)" transform="rotate(-15, 200, 150)">
+    <!-- Crimped Base -->
+    <polygon points="60,115 85,110 85,170 60,165" fill="#94A3B8"/>
+    
+    <!-- Tube Body -->
+    <polygon points="85,110 280,122 280,158 85,170" fill="url(#tube)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <polygon points="120,113 250,120 250,160 120,167" fill="#0D9488" opacity="0.15"/>
+    <text x="185" y="137" font-family="Inter, sans-serif" font-weight="900" font-size="13" fill="#0D9488" text-anchor="middle">CANDID CREAM</text>
+    <text x="185" y="152" font-family="Inter, sans-serif" font-weight="600" font-size="9" fill="#1E293B" text-anchor="middle">30 g tube</text>
+
+    <!-- Shoulder & Cap -->
+    <polygon points="280,122 300,130 300,150 280,158" fill="#E2E8F0"/>
+    <rect x="300" y="126" width="30" height="28" rx="4" fill="#0D9488"/>
+    <line x1="310" y1="126" x2="310" y2="154" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+    <line x1="320" y1="126" x2="320" y2="154" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+  </g>
+
+  <!-- Card Info Footer -->
+  <rect x="25" y="20" width="110" height="24" rx="12" fill="#0D9488" opacity="0.12"/>
+  <text x="80" y="36" font-family="Inter, sans-serif" font-weight="700" font-size="11" fill="#0D9488" text-anchor="middle">Dermatological</text>
+  
+  <text x="200" y="268" font-family="Inter, sans-serif" font-weight="800" font-size="14" fill="#1E293B" text-anchor="middle">CANDID CREAM</text>
+  <text x="200" y="284" font-family="Inter, sans-serif" font-weight="500" font-size="10" fill="#64748B" text-anchor="middle">Clotrimazole • 30 g tube</text>
+</svg>
